@@ -1,0 +1,3 @@
+﻿id,sentence,official_answers,student_answers,correct_yes_no
+Python loops|Beginner|1|3,"To repeat a block of code a specific number of times over a sequence, we use a <BLANK_1> loop, whereas to execute statements as long as a condition remains true, we use a <BLANK_2> loop.",for ; while,foreach ; conditional,
+Python loops|Beginner|1|4,"To repeat a block of code a specific number of times over a sequence, we use a <BLANK_1> loop, whereas to execute statements as long as a condition remains true, we use a <BLANK_2> loop.",for ; while,loop ; conditional,

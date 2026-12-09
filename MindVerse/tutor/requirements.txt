@@ -1,0 +1,4 @@
+crewai[google-genai]>=1.15,<2
+fastapi
+uvicorn[standard]
+python-dotenv
