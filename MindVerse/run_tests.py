@@ -18,7 +18,7 @@ TOPICS = ["Photosynthesis", "Python loops", "CPU scheduling in operating systems
 LEVELS = ["Beginner", "Intermediate", "Advanced"]
 RUNS = 1            # runs per topic and level
 REPEATS = 3         # how many times each submission is graded
-LOAD = {1: 5, 5: 1, 10: 1}   # users: rounds (10 requests for each row of Table XII)
+LOAD = {1: 5, 5: 1}
 LOAD_TOPICS = ["Gravity", "Volcanoes", "Binary search", "The water cycle", "Supply and demand",
                "Computer networks", "The human heart", "Electric circuits", "The French Revolution", "Probability"]
 # ---------------------------------------------------------------------

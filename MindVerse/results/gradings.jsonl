@@ -1,42 +1,192 @@
-{"id": "Python loops|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.8871928870003103}
-{"id": "Python loops|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0020470790004765}
-{"id": "Python loops|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.6655051179996008}
-{"id": "Python loops|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.972923979999905}
-{"id": "Python loops|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.1054869460003829}
-{"id": "Python loops|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.7884321770006864}
-{"id": "Python loops|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.7130781400001069}
-{"id": "Python loops|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.913351713999873}
-{"id": "Python loops|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.6932708920003279}
-{"id": "Python loops|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9398183489993244}
-{"id": "Python loops|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9090916690001904}
-{"id": "Python loops|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.7006674550002572}
-{"id": "Python loops|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.7692724709995673}
-{"id": "Python loops|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.7363928049999231}
-{"id": "Python loops|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.7914638680003918}
-{"id": "Causes of World War II|Intermediate|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.0181072639998092}
-{"id": "Causes of World War II|Intermediate|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9634112670000832}
-{"id": "Causes of World War II|Intermediate|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9997232989999247}
-{"id": "Causes of World War II|Intermediate|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.2024128409993864}
-{"id": "Causes of World War II|Intermediate|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0078938589995232}
-{"id": "Causes of World War II|Intermediate|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9708582939992993}
-{"id": "Causes of World War II|Intermediate|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.967526536999685}
-{"id": "Causes of World War II|Intermediate|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9078438169999572}
-{"id": "Causes of World War II|Intermediate|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9115535339997223}
-{"id": "Causes of World War II|Advanced|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.908131002999653}
-{"id": "Causes of World War II|Advanced|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9833966690002853}
-{"id": "Causes of World War II|Advanced|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9605518110001867}
-{"id": "Causes of World War II|Advanced|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.7172551720004776}
-{"id": "Causes of World War II|Advanced|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.2084267289992567}
-{"id": "Causes of World War II|Advanced|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.937483562000125}
-{"id": "Causes of World War II|Advanced|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.8773535280006399}
-{"id": "Causes of World War II|Advanced|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9816042669999661}
-{"id": "Causes of World War II|Advanced|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.3425280080000448}
-{"id": "Database normalization|Advanced|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.332472738999968}
-{"id": "Database normalization|Advanced|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.13485042100001}
-{"id": "Database normalization|Advanced|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9634445260007851}
-{"id": "Database normalization|Advanced|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0292697570002929}
-{"id": "Database normalization|Advanced|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0892179709999255}
-{"id": "Database normalization|Advanced|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0538685479996275}
-{"id": "Database normalization|Advanced|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0204375829998753}
-{"id": "Database normalization|Advanced|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.1874914870004432}
-{"id": "Database normalization|Advanced|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9541573179994884}
+{"id": "Photosynthesis|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 71.50192136000078}
+{"id": "Photosynthesis|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0658652099991741}
+{"id": "Photosynthesis|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.9015612590010278}
+{"id": "Photosynthesis|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.118768894999448}
+{"id": "Photosynthesis|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0607265199996618}
+{"id": "Photosynthesis|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0244096549995447}
+{"id": "Photosynthesis|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.1613661689989385}
+{"id": "Photosynthesis|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 5.4985593459987285}
+{"id": "Photosynthesis|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 56.19182222500058}
+{"id": "Photosynthesis|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 1.3294954180000786}
+{"id": "Photosynthesis|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 1.1060658200003672}
+{"id": "Photosynthesis|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 2.2288281439996354}
+{"id": "Photosynthesis|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.5855048979992716}
+{"id": "Photosynthesis|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 7.429661162999764}
+{"id": "Photosynthesis|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.7863802310002939}
+{"id": "Photosynthesis|Intermediate|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.1805531760001031}
+{"id": "Photosynthesis|Intermediate|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.7980866109992348}
+{"id": "Photosynthesis|Intermediate|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 32.603784238001026}
+{"id": "Photosynthesis|Intermediate|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.7355422769996949}
+{"id": "Photosynthesis|Intermediate|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 29.744639975999235}
+{"id": "Photosynthesis|Intermediate|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.8893914860000223}
+{"id": "Photosynthesis|Intermediate|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 12.271296934999555}
+{"id": "Photosynthesis|Intermediate|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 2.166768338998736}
+{"id": "Photosynthesis|Intermediate|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.6323408959997323}
+{"id": "Photosynthesis|Advanced|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.3676780670011794}
+{"id": "Photosynthesis|Advanced|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 41.85791152299862}
+{"id": "Photosynthesis|Advanced|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.6450941800012515}
+{"id": "Photosynthesis|Advanced|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.9280968959992606}
+{"id": "Photosynthesis|Advanced|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 2.38666810200084}
+{"id": "Photosynthesis|Advanced|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.5571012029995472}
+{"id": "Photosynthesis|Advanced|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 4.924396506999983}
+{"id": "Photosynthesis|Advanced|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 4.808029216999785}
+{"id": "Photosynthesis|Advanced|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 2.23992548500064}
+{"id": "Python loops|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.3349727309996524}
+{"id": "Python loops|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.1793875740004296}
+{"id": "Python loops|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 19.481703227998878}
+{"id": "Python loops|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 9.330983776999346}
+{"id": "Python loops|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.3098882829999638}
+{"id": "Python loops|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.3197846860002755}
+{"id": "Python loops|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 3.4799755539988837}
+{"id": "Python loops|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.9747420200001216}
+{"id": "Python loops|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.366049299000224}
+{"id": "Python loops|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.1449566850005795}
+{"id": "Python loops|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.0290905000001658}
+{"id": "Python loops|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9860924519998662}
+{"id": "Python loops|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 7.56857705999937}
+{"id": "Python loops|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.4258069770003203}
+{"id": "Python loops|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 2.830469403999814}
+{"id": "Python loops|Intermediate|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 13.474980012000742}
+{"id": "Python loops|Intermediate|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.1913461399999505}
+{"id": "Python loops|Intermediate|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0337167640009284}
+{"id": "Python loops|Intermediate|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.9241369169994869}
+{"id": "Python loops|Intermediate|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.3273026780007058}
+{"id": "Python loops|Intermediate|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 4.680922964000274}
+{"id": "Python loops|Intermediate|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 7.079818239000815}
+{"id": "Python loops|Intermediate|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 3.0042206960006297}
+{"id": "Python loops|Intermediate|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0466405970000778}
+{"id": "Python loops|Intermediate|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 9.931527427999754}
+{"id": "Python loops|Intermediate|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.5782401369997388}
+{"id": "Python loops|Intermediate|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 8.508481326000037}
+{"id": "Python loops|Intermediate|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 86.07694509499925}
+{"id": "Python loops|Intermediate|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.2617612590001954}
+{"id": "Python loops|Intermediate|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 2.5655100519998086}
+{"id": "Python loops|Advanced|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0896881890002987}
+{"id": "Python loops|Advanced|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 84.67459214600058}
+{"id": "Python loops|Advanced|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.2189752760004922}
+{"id": "Python loops|Advanced|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.515960131000611}
+{"id": "Python loops|Advanced|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.3640263469987985}
+{"id": "Python loops|Advanced|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.1438834719992883}
+{"id": "Python loops|Advanced|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 4.436920947000544}
+{"id": "Python loops|Advanced|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.726137038998786}
+{"id": "Python loops|Advanced|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0263707369995245}
+{"id": "Python loops|Advanced|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 6.557055964000028}
+{"id": "Python loops|Advanced|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 20.518640497000888}
+{"id": "Python loops|Advanced|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 2.0730338070006837}
+{"id": "Python loops|Advanced|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.1343208250000316}
+{"id": "Python loops|Advanced|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.800799905000531}
+{"id": "Python loops|Advanced|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.0178988500010746}
+{"id": "CPU scheduling in operating systems|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.298305206000805}
+{"id": "CPU scheduling in operating systems|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 5.057716380000784}
+{"id": "CPU scheduling in operating systems|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.9206816270016134}
+{"id": "CPU scheduling in operating systems|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 64.8767010219999}
+{"id": "CPU scheduling in operating systems|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.2618645479997213}
+{"id": "CPU scheduling in operating systems|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.029356140001255}
+{"id": "CPU scheduling in operating systems|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.9696680770011881}
+{"id": "CPU scheduling in operating systems|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.4735703249989456}
+{"id": "CPU scheduling in operating systems|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.7791361509989656}
+{"id": "CPU scheduling in operating systems|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9675948679996509}
+{"id": "CPU scheduling in operating systems|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.1709169639998436}
+{"id": "CPU scheduling in operating systems|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.0535931800004619}
+{"id": "CPU scheduling in operating systems|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.7116673500004254}
+{"id": "CPU scheduling in operating systems|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.8203040419994068}
+{"id": "CPU scheduling in operating systems|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.9700854059992707}
+{"id": "CPU scheduling in operating systems|Intermediate|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0272970620007982}
+{"id": "CPU scheduling in operating systems|Intermediate|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.9532153439995454}
+{"id": "CPU scheduling in operating systems|Intermediate|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 2.735555586999908}
+{"id": "CPU scheduling in operating systems|Intermediate|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 2.008544496000468}
+{"id": "CPU scheduling in operating systems|Intermediate|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 6.067165137999837}
+{"id": "CPU scheduling in operating systems|Intermediate|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.032658498001183}
+{"id": "CPU scheduling in operating systems|Intermediate|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 3.836050485000669}
+{"id": "CPU scheduling in operating systems|Intermediate|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0008365559988306}
+{"id": "CPU scheduling in operating systems|Intermediate|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.9934226589994068}
+{"id": "CPU scheduling in operating systems|Intermediate|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.1145910509985697}
+{"id": "CPU scheduling in operating systems|Intermediate|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 6.845842813001582}
+{"id": "CPU scheduling in operating systems|Intermediate|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9696430949989008}
+{"id": "CPU scheduling in operating systems|Intermediate|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.1158730810002453}
+{"id": "CPU scheduling in operating systems|Intermediate|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.7524578709999332}
+{"id": "CPU scheduling in operating systems|Intermediate|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 2.5598487810002553}
+{"id": "CPU scheduling in operating systems|Advanced|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.03806732799967}
+{"id": "CPU scheduling in operating systems|Advanced|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.1137647800005652}
+{"id": "CPU scheduling in operating systems|Advanced|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.9517867730010039}
+{"id": "CPU scheduling in operating systems|Advanced|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 18.544148574001156}
+{"id": "CPU scheduling in operating systems|Advanced|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 13.837744234000638}
+{"id": "CPU scheduling in operating systems|Advanced|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.3048995710014424}
+{"id": "CPU scheduling in operating systems|Advanced|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.9092287919993396}
+{"id": "CPU scheduling in operating systems|Advanced|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.2543542769999476}
+{"id": "CPU scheduling in operating systems|Advanced|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.4227971119998983}
+{"id": "CPU scheduling in operating systems|Advanced|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.6093838549986685}
+{"id": "CPU scheduling in operating systems|Advanced|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9942468579993147}
+{"id": "CPU scheduling in operating systems|Advanced|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.0080915029993776}
+{"id": "CPU scheduling in operating systems|Advanced|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.0172831199997745}
+{"id": "CPU scheduling in operating systems|Advanced|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.2490165830004116}
+{"id": "CPU scheduling in operating systems|Advanced|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.407581747000222}
+{"id": "Causes of World War II|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0824325810008304}
+{"id": "Causes of World War II|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 3.0444831639997574}
+{"id": "Causes of World War II|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.123996955999246}
+{"id": "Causes of World War II|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 3.0616457989999617}
+{"id": "Causes of World War II|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.089468501999363}
+{"id": "Causes of World War II|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.1337742429986974}
+{"id": "Causes of World War II|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.7759516530004475}
+{"id": "Causes of World War II|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0768362380003964}
+{"id": "Causes of World War II|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0195141770000191}
+{"id": "Causes of World War II|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.7114344940000592}
+{"id": "Causes of World War II|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 12.967920885999774}
+{"id": "Causes of World War II|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.6580231950010784}
+{"id": "Causes of World War II|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.8581345830007194}
+{"id": "Causes of World War II|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.1540853990009055}
+{"id": "Causes of World War II|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.781585698001436}
+{"id": "Causes of World War II|Intermediate|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 3.732601915999112}
+{"id": "Causes of World War II|Intermediate|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.3907660610002495}
+{"id": "Causes of World War II|Intermediate|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.407953298999928}
+{"id": "Causes of World War II|Intermediate|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.4300528450003185}
+{"id": "Causes of World War II|Intermediate|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.3952911739997944}
+{"id": "Causes of World War II|Intermediate|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.3765679009993619}
+{"id": "Causes of World War II|Intermediate|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.2206178899996303}
+{"id": "Causes of World War II|Intermediate|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.3963663009999436}
+{"id": "Causes of World War II|Intermediate|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.5293929939998634}
+{"id": "Causes of World War II|Advanced|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.263750408001215}
+{"id": "Causes of World War II|Advanced|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 2.514054131001103}
+{"id": "Causes of World War II|Advanced|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0511366280006769}
+{"id": "Causes of World War II|Advanced|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 2.796576515000197}
+{"id": "Causes of World War II|Advanced|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 5.86524660699979}
+{"id": "Causes of World War II|Advanced|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 4.665952302000733}
+{"id": "Causes of World War II|Advanced|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.153844731999925}
+{"id": "Causes of World War II|Advanced|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 2.489715895999325}
+{"id": "Causes of World War II|Advanced|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 4.157553331999225}
+{"id": "Causes of World War II|Advanced|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 1.5463286989997869}
+{"id": "Causes of World War II|Advanced|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 3.1791705320010806}
+{"id": "Causes of World War II|Advanced|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 2.363945215000058}
+{"id": "Causes of World War II|Advanced|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 2.080382378999275}
+{"id": "Causes of World War II|Advanced|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 12.762572558000102}
+{"id": "Causes of World War II|Advanced|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.0218052790005459}
+{"id": "Database normalization|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.1524015690010856}
+{"id": "Database normalization|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 107.47716225600016}
+{"id": "Database normalization|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.9598927129991353}
+{"id": "Database normalization|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.3502392770005827}
+{"id": "Database normalization|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.1258719060006115}
+{"id": "Database normalization|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 2.9350803140005155}
+{"id": "Database normalization|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 2.48316180600159}
+{"id": "Database normalization|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.6953021939989412}
+{"id": "Database normalization|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.7636711539998942}
+{"id": "Database normalization|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.7428526350013271}
+{"id": "Database normalization|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.1087200549991394}
+{"id": "Database normalization|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 1.1104894330001116}
+{"id": "Database normalization|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 87.29896742399978}
+{"id": "Database normalization|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.2383068420003838}
+{"id": "Database normalization|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 22.031668700999944}
+{"id": "Database normalization|Intermediate|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.2289919360009662}
+{"id": "Database normalization|Intermediate|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.112279060000219}
+{"id": "Database normalization|Intermediate|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.1383922489985707}
+{"id": "Database normalization|Intermediate|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.9431288989999302}
+{"id": "Database normalization|Intermediate|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 60.55869788599921}
+{"id": "Database normalization|Intermediate|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0332242430013139}
+{"id": "Database normalization|Intermediate|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.9935047369999666}
+{"id": "Database normalization|Intermediate|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.0671024100010982}
+{"id": "Database normalization|Intermediate|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.2373408330004168}
+{"id": "Database normalization|Intermediate|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 1.0729144549986813}
+{"id": "Database normalization|Intermediate|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 1.0531535259997327}
+{"id": "Database normalization|Intermediate|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": true, "time": 1.1728654720009217}
+{"id": "Database normalization|Intermediate|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.960770876999959}
+{"id": "Database normalization|Intermediate|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.2171398999998928}
+{"id": "Database normalization|Intermediate|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 1.040697934000491}

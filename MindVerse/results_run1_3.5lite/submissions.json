@@ -1,0 +1,165 @@
+{
+ "Python loops|Beginner|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "for",
+     "while"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "while"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "for",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "foreach",
+     "conditional"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "loop",
+     "conditional"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "Causes of World War II|Intermediate|1": [
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "The Treaty of Versailles is signed, imposing harsh restrictions and reparations on Germany.",
+     "The Great Depression begins globally, causing severe economic instability and desperation.",
+     "Adolf Hitler and the Nazi Party seize power in Germany, pursuing territorial expansion.",
+     "Britain and France adopt a policy of appeasement, allowing Germany to annex the Sudetenland.",
+     "Germany invades Poland, prompting Britain and France to declare war."
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "The Great Depression begins globally, causing severe economic instability and desperation.",
+     "The Treaty of Versailles is signed, imposing harsh restrictions and reparations on Germany.",
+     "Adolf Hitler and the Nazi Party seize power in Germany, pursuing territorial expansion.",
+     "Britain and France adopt a policy of appeasement, allowing Germany to annex the Sudetenland.",
+     "Germany invades Poland, prompting Britain and France to declare war."
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "The Treaty of Versailles is signed, imposing harsh restrictions and reparations on Germany.",
+     "The Great Depression begins globally, causing severe economic instability and desperation.",
+     "Adolf Hitler and the Nazi Party seize power in Germany, pursuing territorial expansion.",
+     "Britain and France adopt a policy of appeasement, allowing Germany to annex the Sudetenland."
+    ]
+   },
+   "label": false
+  }
+ ],
+ "Causes of World War II|Advanced|1": [
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Punitive terms of the Treaty of Versailles and fragile post-WWI economic reconstruction",
+     "Rise of fascism, ideological radicalization, and pursuit of Lebensraum",
+     "Paralysis of international collective security frameworks like the League of Nations",
+     "Failure of appeasement and diplomatic miscalculations leading to the 1939 conflict"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Rise of fascism, ideological radicalization, and pursuit of Lebensraum",
+     "Punitive terms of the Treaty of Versailles and fragile post-WWI economic reconstruction",
+     "Paralysis of international collective security frameworks like the League of Nations",
+     "Failure of appeasement and diplomatic miscalculations leading to the 1939 conflict"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Punitive terms of the Treaty of Versailles and fragile post-WWI economic reconstruction",
+     "Rise of fascism, ideological radicalization, and pursuit of Lebensraum",
+     "Paralysis of international collective security frameworks like the League of Nations"
+    ]
+   },
+   "label": false
+  }
+ ],
+ "Database normalization|Advanced|1": [
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Beyond 3NF: Boyce-Codd Normal Form (BCNF) and Multivalued Dependencies",
+     "Higher Normal Forms: Fourth Normal Form (4NF) and Fifth Normal Form (5NF)",
+     "Pragmatic Engineering: Strategic Denormalization and Performance Optimization"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Higher Normal Forms: Fourth Normal Form (4NF) and Fifth Normal Form (5NF)",
+     "Beyond 3NF: Boyce-Codd Normal Form (BCNF) and Multivalued Dependencies",
+     "Pragmatic Engineering: Strategic Denormalization and Performance Optimization"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Beyond 3NF: Boyce-Codd Normal Form (BCNF) and Multivalued Dependencies",
+     "Higher Normal Forms: Fourth Normal Form (4NF) and Fifth Normal Form (5NF)"
+    ]
+   },
+   "label": false
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "model": "gemini/gemini-3.5-flash-lite",
+ "crewai": "1.15.50",
+ "python": "3.12.3",
+ "machine": "Linux x86_64, 2 CPU cores",
+ "dates": [
+  "2026-12-09"
+ ]
+}

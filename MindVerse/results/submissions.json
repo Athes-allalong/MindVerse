@@ -1,11 +1,14 @@
 {
- "Python loops|Beginner|1": [
+ "Photosynthesis|Beginner|1": [
   {
    "type": "blanks_exact",
    "sub": {
     "answers": [
-     "for",
-     "while"
+     "Sunlight",
+     "Water",
+     "Carbon Dioxide",
+     "Glucose",
+     "Oxygen"
     ]
    },
    "label": true
@@ -15,7 +18,156 @@
    "sub": {
     "answers": [
      "incorrect",
-     "while"
+     "Water",
+     "Carbon Dioxide",
+     "Glucose",
+     "Oxygen"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "Sunlight",
+     "Water",
+     "Carbon Dioxide",
+     "Glucose",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "Solar energy",
+     "H2O",
+     "CO2",
+     "Sugar",
+     "O2"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "Light",
+     "Liquid",
+     "Gas",
+     "Energy",
+     "Air"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "Photosynthesis|Intermediate|1": [
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Light strikes chlorophyll in the thylakoid membrane.",
+     "Electrons move through an electron transport chain, generating ATP and NADPH.",
+     "Water molecules are split, releasing oxygen as a byproduct.",
+     "Carbon dioxide is fixed in the stroma during the Calvin Cycle.",
+     "RuBisCO mediates the conversion of carbon into G3P.",
+     "G3P is used to form glucose."
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Electrons move through an electron transport chain, generating ATP and NADPH.",
+     "Light strikes chlorophyll in the thylakoid membrane.",
+     "Water molecules are split, releasing oxygen as a byproduct.",
+     "Carbon dioxide is fixed in the stroma during the Calvin Cycle.",
+     "RuBisCO mediates the conversion of carbon into G3P.",
+     "G3P is used to form glucose."
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Light strikes chlorophyll in the thylakoid membrane.",
+     "Electrons move through an electron transport chain, generating ATP and NADPH.",
+     "Water molecules are split, releasing oxygen as a byproduct.",
+     "Carbon dioxide is fixed in the stroma during the Calvin Cycle.",
+     "RuBisCO mediates the conversion of carbon into G3P."
+    ]
+   },
+   "label": false
+  }
+ ],
+ "Photosynthesis|Advanced|1": [
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Light is captured by the light-harvesting complexes (LHCs) via excitonic energy transfer.",
+     "Photosystem II utilizes the oxygen-evolving complex (OEC) to initiate electron transport and establish a proton motive force.",
+     "Electrons are transferred through the transport chain, contributing to the reduction of NADP+ and synthesis of ATP.",
+     "The Calvin-Benson-Bassham (CBB) cycle utilizes ATP and NADPH to fix carbon via the Rubisco enzyme.",
+     "In adaptive pathways like C4 or CAM, carbon fixation is decoupled from light reactions to minimize photorespiration."
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Photosystem II utilizes the oxygen-evolving complex (OEC) to initiate electron transport and establish a proton motive force.",
+     "Light is captured by the light-harvesting complexes (LHCs) via excitonic energy transfer.",
+     "Electrons are transferred through the transport chain, contributing to the reduction of NADP+ and synthesis of ATP.",
+     "The Calvin-Benson-Bassham (CBB) cycle utilizes ATP and NADPH to fix carbon via the Rubisco enzyme.",
+     "In adaptive pathways like C4 or CAM, carbon fixation is decoupled from light reactions to minimize photorespiration."
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "puzzle",
+   "sub": {
+    "ordered_blocks": [
+     "Light is captured by the light-harvesting complexes (LHCs) via excitonic energy transfer.",
+     "Photosystem II utilizes the oxygen-evolving complex (OEC) to initiate electron transport and establish a proton motive force.",
+     "Electrons are transferred through the transport chain, contributing to the reduction of NADP+ and synthesis of ATP.",
+     "The Calvin-Benson-Bassham (CBB) cycle utilizes ATP and NADPH to fix carbon via the Rubisco enzyme."
+    ]
+   },
+   "label": false
+  }
+ ],
+ "Python loops|Beginner|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "for",
+     "while",
+     "break"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "while",
+     "break"
     ]
    },
    "label": false
@@ -25,6 +177,7 @@
    "sub": {
     "answers": [
      "for",
+     "while",
      ""
     ]
    },
@@ -35,7 +188,8 @@
    "sub": {
     "answers": [
      "foreach",
-     "conditional"
+     "conditional",
+     "exit"
     ]
    },
    "label": null
@@ -44,8 +198,341 @@
    "type": "blanks_partial",
    "sub": {
     "answers": [
-     "loop",
-     "conditional"
+     "fo",
+     "whi",
+     "bre"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "Python loops|Intermediate|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "else",
+     "break",
+     "zip()"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "break",
+     "zip()"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "else",
+     "break",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "otherwise",
+     "termination signal",
+     "itertools.zip_longest"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "els",
+     "brk",
+     "zip"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "Python loops|Advanced|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "generators",
+     "comprehensions"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "comprehensions"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "generators",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "iterators",
+     "list comprehensions"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "gen",
+     "loops"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "CPU scheduling in operating systems|Beginner|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "traffic cop",
+     "First-Come, First-Served (FCFS)",
+     "Shortest Job First (SJF)"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "First-Come, First-Served (FCFS)",
+     "Shortest Job First (SJF)"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "traffic cop",
+     "First-Come, First-Served (FCFS)",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "dispatcher",
+     "FIFO",
+     "Shortest Task Next"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "manager",
+     "First-Come",
+     "Shortest"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "CPU scheduling in operating systems|Intermediate|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "non-preemptive",
+     "preemptive",
+     "turnaround time"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "preemptive",
+     "turnaround time"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "non-preemptive",
+     "preemptive",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "non-preemptive",
+     "preemptive",
+     "turnaround duration"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "non-pre",
+     "pre",
+     "TAT"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "CPU scheduling in operating systems|Advanced|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "Rate Monotonic Scheduling",
+     "Earliest Deadline First",
+     "Queueing Theory"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "Earliest Deadline First",
+     "Queueing Theory"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "Rate Monotonic Scheduling",
+     "Earliest Deadline First",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "RMS",
+     "EDF",
+     "Queuing models"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "Rate Monotonic",
+     "Earliest Deadline",
+     "Queueing"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "Causes of World War II|Beginner|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "Treaty of Versailles",
+     "appeasement"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "appeasement"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "Treaty of Versailles",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "Versailles Peace Treaty",
+     "concession"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "Versailles",
+     "appease"
     ]
    },
    "label": null
@@ -56,11 +543,11 @@
    "type": "puzzle",
    "sub": {
     "ordered_blocks": [
-     "The Treaty of Versailles is signed, imposing harsh restrictions and reparations on Germany.",
-     "The Great Depression begins globally, causing severe economic instability and desperation.",
-     "Adolf Hitler and the Nazi Party seize power in Germany, pursuing territorial expansion.",
-     "Britain and France adopt a policy of appeasement, allowing Germany to annex the Sudetenland.",
-     "Germany invades Poland, prompting Britain and France to declare war."
+     "The Treaty of Versailles imposes heavy reparations and restrictions on Germany.",
+     "Fascist regimes rise in Germany, Italy, and Japan, seeking territorial expansion.",
+     "The policy of appeasement is pursued by Britain and France to avoid conflict.",
+     "Germany annexes Austria and the Sudetenland, defying international treaties.",
+     "Germany invades Poland in 1939, triggering the start of World War II."
     ]
    },
    "label": true
@@ -69,11 +556,11 @@
    "type": "puzzle",
    "sub": {
     "ordered_blocks": [
-     "The Great Depression begins globally, causing severe economic instability and desperation.",
-     "The Treaty of Versailles is signed, imposing harsh restrictions and reparations on Germany.",
-     "Adolf Hitler and the Nazi Party seize power in Germany, pursuing territorial expansion.",
-     "Britain and France adopt a policy of appeasement, allowing Germany to annex the Sudetenland.",
-     "Germany invades Poland, prompting Britain and France to declare war."
+     "Fascist regimes rise in Germany, Italy, and Japan, seeking territorial expansion.",
+     "The Treaty of Versailles imposes heavy reparations and restrictions on Germany.",
+     "The policy of appeasement is pursued by Britain and France to avoid conflict.",
+     "Germany annexes Austria and the Sudetenland, defying international treaties.",
+     "Germany invades Poland in 1939, triggering the start of World War II."
     ]
    },
    "label": false
@@ -82,10 +569,10 @@
    "type": "puzzle",
    "sub": {
     "ordered_blocks": [
-     "The Treaty of Versailles is signed, imposing harsh restrictions and reparations on Germany.",
-     "The Great Depression begins globally, causing severe economic instability and desperation.",
-     "Adolf Hitler and the Nazi Party seize power in Germany, pursuing territorial expansion.",
-     "Britain and France adopt a policy of appeasement, allowing Germany to annex the Sudetenland."
+     "The Treaty of Versailles imposes heavy reparations and restrictions on Germany.",
+     "Fascist regimes rise in Germany, Italy, and Japan, seeking territorial expansion.",
+     "The policy of appeasement is pursued by Britain and France to avoid conflict.",
+     "Germany annexes Austria and the Sudetenland, defying international treaties."
     ]
    },
    "label": false
@@ -93,73 +580,168 @@
  ],
  "Causes of World War II|Advanced|1": [
   {
-   "type": "puzzle",
+   "type": "blanks_exact",
    "sub": {
-    "ordered_blocks": [
-     "Punitive terms of the Treaty of Versailles and fragile post-WWI economic reconstruction",
-     "Rise of fascism, ideological radicalization, and pursuit of Lebensraum",
-     "Paralysis of international collective security frameworks like the League of Nations",
-     "Failure of appeasement and diplomatic miscalculations leading to the 1939 conflict"
+    "answers": [
+     "Treaty of Versailles",
+     "Great Depression",
+     "appeasement"
     ]
    },
    "label": true
   },
   {
-   "type": "puzzle",
+   "type": "blanks_exact",
    "sub": {
-    "ordered_blocks": [
-     "Rise of fascism, ideological radicalization, and pursuit of Lebensraum",
-     "Punitive terms of the Treaty of Versailles and fragile post-WWI economic reconstruction",
-     "Paralysis of international collective security frameworks like the League of Nations",
-     "Failure of appeasement and diplomatic miscalculations leading to the 1939 conflict"
+    "answers": [
+     "incorrect",
+     "Great Depression",
+     "appeasement"
     ]
    },
    "label": false
   },
   {
-   "type": "puzzle",
+   "type": "blanks_exact",
    "sub": {
-    "ordered_blocks": [
-     "Punitive terms of the Treaty of Versailles and fragile post-WWI economic reconstruction",
-     "Rise of fascism, ideological radicalization, and pursuit of Lebensraum",
-     "Paralysis of international collective security frameworks like the League of Nations"
+    "answers": [
+     "Treaty of Versailles",
+     "Great Depression",
+     ""
     ]
    },
    "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "Versailles Treaty",
+     "economic collapse",
+     "the policy of appeasement"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "Treaty",
+     "Depression",
+     "appeasement policy"
+    ]
+   },
+   "label": null
   }
  ],
- "Database normalization|Advanced|1": [
+ "Database normalization|Beginner|1": [
   {
-   "type": "puzzle",
+   "type": "blanks_exact",
    "sub": {
-    "ordered_blocks": [
-     "Beyond 3NF: Boyce-Codd Normal Form (BCNF) and Multivalued Dependencies",
-     "Higher Normal Forms: Fourth Normal Form (4NF) and Fifth Normal Form (5NF)",
-     "Pragmatic Engineering: Strategic Denormalization and Performance Optimization"
+    "answers": [
+     "data redundancy",
+     "Normal Forms"
     ]
    },
    "label": true
   },
   {
-   "type": "puzzle",
+   "type": "blanks_exact",
    "sub": {
-    "ordered_blocks": [
-     "Higher Normal Forms: Fourth Normal Form (4NF) and Fifth Normal Form (5NF)",
-     "Beyond 3NF: Boyce-Codd Normal Form (BCNF) and Multivalued Dependencies",
-     "Pragmatic Engineering: Strategic Denormalization and Performance Optimization"
+    "answers": [
+     "incorrect",
+     "Normal Forms"
     ]
    },
    "label": false
   },
   {
-   "type": "puzzle",
+   "type": "blanks_exact",
    "sub": {
-    "ordered_blocks": [
-     "Beyond 3NF: Boyce-Codd Normal Form (BCNF) and Multivalued Dependencies",
-     "Higher Normal Forms: Fourth Normal Form (4NF) and Fifth Normal Form (5NF)"
+    "answers": [
+     "data redundancy",
+     ""
     ]
    },
    "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "data duplication",
+     "normalization levels"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "redundancy",
+     "forms"
+    ]
+   },
+   "label": null
+  }
+ ],
+ "Database normalization|Intermediate|1": [
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "1NF",
+     "2NF",
+     "3NF"
+    ]
+   },
+   "label": true
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "incorrect",
+     "2NF",
+     "3NF"
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_exact",
+   "sub": {
+    "answers": [
+     "1NF",
+     "2NF",
+     ""
+    ]
+   },
+   "label": false
+  },
+  {
+   "type": "blanks_reworded",
+   "sub": {
+    "answers": [
+     "First Normal Form",
+     "Second Normal Form",
+     "Third Normal Form"
+    ]
+   },
+   "label": null
+  },
+  {
+   "type": "blanks_partial",
+   "sub": {
+    "answers": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "label": null
   }
  ]
 }

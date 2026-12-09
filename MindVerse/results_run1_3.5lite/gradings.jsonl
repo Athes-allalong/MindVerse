@@ -1,0 +1,42 @@
+{"id": "Python loops|Beginner|1|0", "rep": 1, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.8871928870003103}
+{"id": "Python loops|Beginner|1|0", "rep": 2, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 1.0020470790004765}
+{"id": "Python loops|Beginner|1|0", "rep": 3, "type": "blanks_exact", "label": true, "rule": true, "verdict": true, "time": 0.6655051179996008}
+{"id": "Python loops|Beginner|1|1", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.972923979999905}
+{"id": "Python loops|Beginner|1|1", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 1.1054869460003829}
+{"id": "Python loops|Beginner|1|1", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.7884321770006864}
+{"id": "Python loops|Beginner|1|2", "rep": 1, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.7130781400001069}
+{"id": "Python loops|Beginner|1|2", "rep": 2, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.913351713999873}
+{"id": "Python loops|Beginner|1|2", "rep": 3, "type": "blanks_exact", "label": false, "rule": false, "verdict": false, "time": 0.6932708920003279}
+{"id": "Python loops|Beginner|1|3", "rep": 1, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9398183489993244}
+{"id": "Python loops|Beginner|1|3", "rep": 2, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.9090916690001904}
+{"id": "Python loops|Beginner|1|3", "rep": 3, "type": "blanks_reworded", "label": null, "rule": false, "verdict": false, "time": 0.7006674550002572}
+{"id": "Python loops|Beginner|1|4", "rep": 1, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.7692724709995673}
+{"id": "Python loops|Beginner|1|4", "rep": 2, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.7363928049999231}
+{"id": "Python loops|Beginner|1|4", "rep": 3, "type": "blanks_partial", "label": null, "rule": false, "verdict": false, "time": 0.7914638680003918}
+{"id": "Causes of World War II|Intermediate|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.0181072639998092}
+{"id": "Causes of World War II|Intermediate|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9634112670000832}
+{"id": "Causes of World War II|Intermediate|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9997232989999247}
+{"id": "Causes of World War II|Intermediate|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.2024128409993864}
+{"id": "Causes of World War II|Intermediate|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0078938589995232}
+{"id": "Causes of World War II|Intermediate|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9708582939992993}
+{"id": "Causes of World War II|Intermediate|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.967526536999685}
+{"id": "Causes of World War II|Intermediate|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9078438169999572}
+{"id": "Causes of World War II|Intermediate|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9115535339997223}
+{"id": "Causes of World War II|Advanced|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.908131002999653}
+{"id": "Causes of World War II|Advanced|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9833966690002853}
+{"id": "Causes of World War II|Advanced|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9605518110001867}
+{"id": "Causes of World War II|Advanced|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.7172551720004776}
+{"id": "Causes of World War II|Advanced|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.2084267289992567}
+{"id": "Causes of World War II|Advanced|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.937483562000125}
+{"id": "Causes of World War II|Advanced|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.8773535280006399}
+{"id": "Causes of World War II|Advanced|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9816042669999661}
+{"id": "Causes of World War II|Advanced|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.3425280080000448}
+{"id": "Database normalization|Advanced|1|0", "rep": 1, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.332472738999968}
+{"id": "Database normalization|Advanced|1|0", "rep": 2, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 1.13485042100001}
+{"id": "Database normalization|Advanced|1|0", "rep": 3, "type": "puzzle", "label": true, "rule": true, "verdict": true, "time": 0.9634445260007851}
+{"id": "Database normalization|Advanced|1|1", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0292697570002929}
+{"id": "Database normalization|Advanced|1|1", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0892179709999255}
+{"id": "Database normalization|Advanced|1|1", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0538685479996275}
+{"id": "Database normalization|Advanced|1|2", "rep": 1, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.0204375829998753}
+{"id": "Database normalization|Advanced|1|2", "rep": 2, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 1.1874914870004432}
+{"id": "Database normalization|Advanced|1|2", "rep": 3, "type": "puzzle", "label": false, "rule": false, "verdict": false, "time": 0.9541573179994884}
